@@ -72,6 +72,11 @@ A screensaver is the image you see when your Supernote is turned off.
 Sideloading apps enables you to run Android apps on your Supernote. See [this tutorial](https://github.com/dwongdev/sugoi-supernote/blob/main/Guides/how%20to%20sideload%20supernote.md)
 
 - [Reddit Discussion](https://www.reddit.com/r/Supernote/comments/1b4y578/what_is_everyone_sideloading/): many users have posted their experiences with various Android apps on their Supernote device
+- [Inkread](https://github.com/j-raghavan/inkread): an e-ink reader with handwritten annotations
+- [MonoPaint](https://github.com/mpdairy/monopaint): a painting app with a fast e-ink pen, layers and wet media
+- [NYT Games for Supernote](https://github.com/ellinglien/supernote-nyt-games): the NYT Crossword, Mini, Wordle, Connections, Spelling Bee and Strands, tuned for greyscale
+- [Sudoku E-ink](https://github.com/ktacrack/SudokuEink): Sudoku made for e-ink
+- [Superdood](https://github.com/ellinglien/superdood): a sketchbook journal with a brush engine and live drawing together
 - [Supernote OPDS Sync](https://github.com/FazalAAli/supernote-opds-sync): download the books from an OPDS catalog (Calibre-Web, Kavita, Komga, Bindery, etc.) into your Supernote's library
 
 ### Supernote Official
