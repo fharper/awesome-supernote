@@ -96,7 +96,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 - [1:1](templates/One_2_one.png) ([Photoshop](templates/photoshop/One_2_one.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [2 columns lined](templates/2columns.png) by Jason Silverthorne
 - [8 mm, 2 columns](templates/8mm-2columns.png) by [Frédéric Harper](https://fred.dev)
-- [Boat Log Sheet](templates/BoatLogSheet.png) by [Michael Muscroft](https://michaelmuscroft.com)
+- [Boat Log Sheet](templates/BoatLogSheet.png) by Michael Muscroft
 - [Brainstorming Session](templates/Brainstorming_Session.png) ([Photoshop](templates/photoshop/Brainstorming_Session.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [College Rule Black](templates/College_rule_black.png) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Daily Planner - Spanish](https://www.reddit.com/r/Supernote/comments/nonng2/more_templates_a6x_toolbar_adjusted_productivity/): a daily productivity planner in Spanish
