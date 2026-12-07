@@ -124,6 +124,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 
 Please note that most tools need some developer skills to be used.
 
+- [Fireside Folio](https://firesidefolio.com/guides/kobo-boox-pocketbook-supernote): free public-domain books, comics, classic magazines, write-on puzzle books and planner templates to download as EPUB or PDF and copy over with Browse & Access, plus a public OPDS catalog at `https://firesidefolio.com/opds/catalog`
 - [Hyperlinked PDF Notebook Generator for E Ink Tablets](https://github.com/jacrify/diaryGenerator): generate custom hyperlinked PDF notebooks for use on eink tablets
 - [Inkward](https://inkward.life): syncs your handwritten Supernote notes via Supernote Cloud and gives back a calm daily, weekly, and monthly reflection of your own words; private, EU-hosted, GDPR-first.
 - [NoTeTO](https://github.com/dynobo/noteto): Notetaking Template Tool for the reMarkable tablet, but can be use easily for Supernote
