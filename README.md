@@ -73,6 +73,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 
 - [Reddit Discussion](https://www.reddit.com/r/Supernote/comments/1b4y578/what_is_everyone_sideloading/): many users have posted their experiences with various Android apps on their Supernote device
 - [Inkread](https://github.com/j-raghavan/inkread): an e-ink reader with handwritten annotations
+- [Lector](https://github.com/fromych1/lector-app/releases/latest): an offline EPUB, PDF, FB2, and OPDS reader with 29 on-device voices and high-contrast themes (sideloadable APK without Google Play Services)
 - [MonoPaint](https://github.com/mpdairy/monopaint): a painting app with a fast e-ink pen, layers and wet media
 - [NYT Games for Supernote](https://github.com/ellinglien/supernote-nyt-games): the NYT Crossword, Mini, Wordle, Connections, Spelling Bee and Strands, tuned for greyscale
 - [Sudoku E-ink](https://github.com/ktacrack/SudokuEink): Sudoku made for e-ink
