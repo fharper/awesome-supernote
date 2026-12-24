@@ -119,6 +119,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 #### Various
 
 - [Supernote A5X/A6X Templates](https://supernote-templates.mostlyuseful.tech/) (102 templates)
+- [The PDF Planner templates](https://thepdfplanner.com/templates/supernote-nomad) (16 free one-page templates for the Nomad and Manta, PDF + PNG at the exact screen size; the site also sells a linked planner)
 - [Various Templates](https://www.reddit.com/r/Supernote/comments/o54evn/various_templates/) (dot grid, meeting notes, notes, daily planner)
 
 ### Tools

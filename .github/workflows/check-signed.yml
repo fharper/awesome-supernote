@@ -1,14 +1,26 @@
 ---
-name: Validate if commits are signed
-on: [pull_request, pull_request_target]
+name: Check Signed Commits
+on: [pull_request]
+
+permissions:
+  contents: read
+  pull-requests: read
 
 jobs:
   signed-commits-check:
     runs-on: ubuntu-latest
     steps:
 
-      - name: Check out the repository code
-        uses: actions/checkout@v4.2.2
-
       - name: Check if the commits are signed
-        uses: 1Password/check-signed-commits-action@v1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          unsigned=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/commits" --paginate --jq '.[] | select(.commit.verification.verified | not) | .sha')
+          if [[ -n "$unsigned" ]]; then
+            for sha in $unsigned; do
+              echo "::error::Commit $sha is not signed"
+            done
+            exit 1
+          fi
+          echo "Every commit is signed"
