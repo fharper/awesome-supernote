@@ -1,6 +1,9 @@
 ---
-name: Markdown Syntax Validation
-on: [push, pull_request, workflow_dispatch]
+name: Check Markdown
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -11,18 +14,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout this repository
-        uses: actions/checkout@v4.1.4
+        uses: actions/checkout@v7.0.1
 
       - name: Download .markdownlint.json
-        uses: suisei-cn/actions-download-file@v1.4.0
+        run: curl -fsSL -o .markdownlint.json https://raw.githubusercontent.com/fharper/gh-configs/main/.markdownlint.json
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7.2.0
         with:
-          url: "https://raw.githubusercontent.com/fharper/gh-configs/main/.markdownlint.json"
+          node-version-file: .tools/.tool-versions
+          cache: npm
+          cache-dependency-path: .tools/markdownlint/package-lock.json
+
+      - name: Install markdownlint
+        run: npm ci --prefix .tools/markdownlint
 
       - name: Validate Markdown
-        uses: DavidAnson/markdownlint-cli2-action@v13.0.0
-        with:
-          command: config
-          globs: |
-            .markdownlint.json
-            **/*.md
-            #**/node_modules
+        run: .tools/markdownlint/node_modules/.bin/markdownlint-cli2 --config .tools/markdownlint/.markdownlint-cli2.jsonc "**/*.md" "#.tools" "#**/node_modules"
