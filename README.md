@@ -97,6 +97,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 
 - [1:1](templates/One_2_one.png) ([Photoshop](templates/photoshop/One_2_one.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [2 columns lined](templates/2columns.png) by Jason Silverthorne
+- [2027 Linked Calendar](https://eink.iymka.com/supernote): a free 2027 calendar with 12 months and 53 weeks, separate PDFs for the Manta and the Nomad, Monday or Sunday start
 - [8 mm, 2 columns](templates/8mm-2columns.png) by [Frédéric Harper](https://fred.dev)
 - [Boat Log Sheet](templates/BoatLogSheet.png) by Michael Muscroft
 - [Brainstorming Session](templates/Brainstorming_Session.png) ([Photoshop](templates/photoshop/Brainstorming_Session.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
