@@ -114,6 +114,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 - [Meeting & Decision Book](https://inkdesk-notes.itch.io/meeting-decision-book-sample): a free undated meeting notebook as a linked PDF, separate files for the Manta and the Nomad, 12 meetings and 8 decisions (links checked on a computer, not yet on a device)
 - [Meeting Notes](templates/Meeting_Notes.png) ([Photoshop](templates/photoshop/Meeting_Notes.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Meeting Page](templates/Meeting_Page.png) ([Photoshop](templates/photoshop/Meeting_Page.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
+- [Nordverk Studio January 2027 planner](https://templates.nordverkstudio.com/): a free 23-page January 2027 sample of a paid, full-year 2027 hyperlinked weekly planner for the Supernote Manta
 - [Simple Todo List with Priority](templates/Simple-Todo-Priority.png)
 - [Todo list + Daily Planner](https://www.reddit.com/r/Supernote/comments/o9qpr1/lists_to_does_templates_ax5/): 3 templates around tasks, daily planner and todo
 - [Weekly Planner/Note Templates](https://www.reddit.com/r/Supernote/comments/pmqeq7/my_weekly_plannernote_templates/)
