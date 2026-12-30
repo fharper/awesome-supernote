@@ -111,6 +111,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 - [Lined Medium Black](templates/Lined_Medium_Black.png) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Lined Small Black](templates/Lined_Small_Black.png) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Meal Planner](templates/Meal_Planner.png) ([Photoshop](templates/photoshop/Meal_Planner.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
+- [Meeting & Decision Book](https://inkdesk-notes.itch.io/meeting-decision-book-sample): a free undated meeting notebook as a linked PDF, separate files for the Manta and the Nomad, 12 meetings and 8 decisions (links checked on a computer, not yet on a device)
 - [Meeting Notes](templates/Meeting_Notes.png) ([Photoshop](templates/photoshop/Meeting_Notes.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Meeting Page](templates/Meeting_Page.png) ([Photoshop](templates/photoshop/Meeting_Page.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Simple Todo List with Priority](templates/Simple-Todo-Priority.png)
