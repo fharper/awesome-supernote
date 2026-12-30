@@ -112,6 +112,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 - [Meal Planner](templates/Meal_Planner.png) ([Photoshop](templates/photoshop/Meal_Planner.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Meeting Notes](templates/Meeting_Notes.png) ([Photoshop](templates/photoshop/Meeting_Notes.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Meeting Page](templates/Meeting_Page.png) ([Photoshop](templates/photoshop/Meeting_Page.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
+- [Planner PDF from your calendar](https://planer.pitufo-holdings.de/en/e-ink-planner-pdf/): makes a linked planner PDF for the Manta or the Nomad from your own calendar file (.ics), for 1 to 24 months, made in your browser; free with up to ten notes pages, more for a one-time €15.97 plus tax; not yet tried on a real tablet
 - [Simple Todo List with Priority](templates/Simple-Todo-Priority.png)
 - [Todo list + Daily Planner](https://www.reddit.com/r/Supernote/comments/o9qpr1/lists_to_does_templates_ax5/): 3 templates around tasks, daily planner and todo
 - [Weekly Planner/Note Templates](https://www.reddit.com/r/Supernote/comments/pmqeq7/my_weekly_plannernote_templates/)
