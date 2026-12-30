@@ -133,6 +133,7 @@ Please note that most tools need some developer skills to be used.
 - [ftak EPUB](https://epub.ftak.net/?s=awesome-supernote): web converter that turns PDF books, scans included, into EPUBs with real paragraphs and a chapter list, so the text can be resized on the Supernote; text PDFs up to 2,000 pages are free, scans are free for the first 20 pages, then paid
 - [Hyperlinked PDF Notebook Generator for E Ink Tablets](https://github.com/jacrify/diaryGenerator): generate custom hyperlinked PDF notebooks for use on eink tablets
 - [Inkward](https://inkward.life): syncs your handwritten Supernote notes via Supernote Cloud and gives back a calm daily, weekly, and monthly reflection of your own words; private, EU-hosted, GDPR-first.
+- [Library of Alexandria OPDS catalog](https://opds.libraryofalexandria.com/opds/root.xml): OPDS 1.2 catalogue of 1,157 classics, with free EPUB and PDF downloads, that can be browsed from an OPDS client such as Supernote OPDS Sync.
 - [NoTeTO](https://github.com/dynobo/noteto): Notetaking Template Tool for the reMarkable tablet, but can be use easily for Supernote
 - [PySN-digest](https://gitlab.com/mmujynya/pysn-digest): the first unofficial library of tools editing vector-points in .mark and .note files
 - [Python script for conversion .note file to text using Google Vision OCR](https://www.reddit.com/r/Supernote/comments/quz3o8/python_script_for_conversion_note_file_to_text/): extract text from note file using Google Vision OCR
