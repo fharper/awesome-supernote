@@ -110,6 +110,7 @@ Sideloading apps enables you to run Android apps on your Supernote. See [this tu
 - [Idea Incubator](templates/Idea_Incubator.png) ([Photoshop](templates/photoshop/Idea_Incubator.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Lined Medium Black](templates/Lined_Medium_Black.png) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Lined Small Black](templates/Lined_Small_Black.png) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
+- [markable.page 2027 Planner](https://markable.page/free-planner?device=supernote-manta&utm_source=github): a free 2027 hyperlinked planner PDF, sized for the Nomad, Manta and A5 X, with your week start, hours and tab side (the site also sells other planners)
 - [Meal Planner](templates/Meal_Planner.png) ([Photoshop](templates/photoshop/Meal_Planner.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
 - [Meeting & Decision Book](https://inkdesk-notes.itch.io/meeting-decision-book-sample): a free undated meeting notebook as a linked PDF, separate files for the Manta and the Nomad, 12 meetings and 8 decisions (links checked on a computer, not yet on a device)
 - [Meeting Notes](templates/Meeting_Notes.png) ([Photoshop](templates/photoshop/Meeting_Notes.psd)) by [Arno Guedj](https://www.reddit.com/user/Arnofromparis)
